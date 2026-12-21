@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="DR. SARDOR BATIROVICH — хирург-стоматолог, стаж 8 лет. PhD, доцент-преподаватель. Приём: Sherxon dental klinikasi (Шават) и Quvondiq medical-2 klinikasi (Ургенч). Запись: +998 91 435 21 35." />
+  <meta name="theme-color" content="#0B132B" />
+  <title>DR. SARDOR BATIROVICH — Хирург-стоматолог</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230284C7'/%3E%3Cstop offset='100%25' stop-color='%232563EB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 14c-6 0-11 3.5-11 10.2 0 5 1.8 9.2 3.2 14.5 1.1 4.1 2.2 11.3 4.8 11.3 2 0 2.3-5.2 3-9.2.2-1 .8-1.4 1.3-1.4s1.1.4 1.3 1.4c.7 4 1 9.2 3 9.2 2.6 0 3.7-7.2 4.8-11.3 1.4-5.3 3.2-9.5 3.2-14.5C43 17.5 38 14 32 14z' fill='%23ffffff'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="DR. SARDOR BATIROVICH">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 6C14.8 6 11 9.4 11 14.8C11 19 12.6 22.8 13.8 27.2C14.7 30.5 15.6 34.5 17.5 34.5C19 34.5 19.3 30.6 19.8 27.4C19.9 26.8 20.1 26.8 20.2 27.4C20.7 30.6 21 34.5 22.5 34.5C24.4 34.5 25.3 30.5 26.2 27.2C27.4 22.8 29 19 29 14.8C29 9.4 25.2 6 20 6Z" fill="currentColor"/>
+            <path d="M26.5 9.5L27.5 11.7L29.7 12.7L27.5 13.7L26.5 15.9L25.5 13.7L23.3 12.7L25.5 11.7L26.5 9.5Z" fill="#BAE6FD"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">DR. SARDOR</span>
+          <span class="brand-sub">BATIROVICH</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services" class="nav-link" data-i18n="navServices">Услуги</a>
+        <a href="#about" class="nav-link" data-i18n="navAbout">О враче</a>
+        <a href="#process" class="nav-link" data-i18n="navProcess">Этапы</a>
+        <a href="#reviews" class="nav-link" data-i18n="navReviews">Отзывы</a>
+        <a href="#faq" class="nav-link" data-i18n="navFaq">FAQ</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Выбор языка">
+          <button type="button" class="lang-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" class="lang-btn" data-lang="uz" aria-pressed="false">UZ</button>
+        </div>
+
+        <a href="tel:+998914352135" class="header-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+998 91 435 21 35</span>
+        </a>
+
+        <button type="button" class="btn btn-primary btn-sm btn-shimmer header-cta" data-open-booking data-i18n="ctaBookShort">
+          Записаться
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-menu-backdrop" id="mobileMenuBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-header">
+      <div class="brand brand-dark">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 6C14.8 6 11 9.4 11 14.8C11 19 12.6 22.8 13.8 27.2C14.7 30.5 15.6 34.5 17.5 34.5C19 34.5 19.3 30.6 19.8 27.4C19.9 26.8 20.1 26.8 20.2 27.4C20.7 30.6 21 34.5 22.5 34.5C24.4 34.5 25.3 30.5 26.2 27.2C27.4 22.8 29 19 29 14.8C29 9.4 25.2 6 20 6Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">DR. SARDOR</span>
+          <span class="brand-sub">BATIROVICH</span>
+        </span>
+      </div>
+      <button type="button" class="mobile-menu-close" id="mobileMenuClose" aria-label="Закрыть меню">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-lang-wrap">
+      <div class="lang-switch lang-switch-mobile" role="group" aria-label="Выбор языка">
+        <button type="button" class="lang-btn is-active" data-lang="ru" aria-pressed="true">Русский (RU)</button>
+        <button type="button" class="lang-btn" data-lang="uz" aria-pressed="false">O‘zbekcha (UZ)</button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" aria-label="Мобильная навигация">
+      <a href="#services" class="mobile-nav-link" data-i18n="navServices">Услуги</a>
+      <a href="#about" class="mobile-nav-link" data-i18n="navAbout">О враче</a>
+      <a href="#process" class="mobile-nav-link" data-i18n="navProcess">Этапы</a>
+      <a href="#reviews" class="mobile-nav-link" data-i18n="navReviews">Отзывы</a>
+      <a href="#faq" class="mobile-nav-link" data-i18n="navFaq">FAQ</a>
+      <a href="#contact" class="mobile-nav-link" data-i18n="navContact">Контакты</a>
+    </nav>
+
+    <div class="mobile-menu-footer">
+      <a href="tel:+998914352135" class="btn btn-outline btn-block">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>+998 91 435 21 35</span>
+      </a>
+      <button type="button" class="btn btn-primary btn-block btn-shimmer" data-open-booking data-i18n="ctaBookFull">
+        Записаться на приём
+      </button>
+      <p class="mobile-hours" data-i18n="hoursShort">Пн–Сб: 09:00 – 20:00</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="hero-grid"></div>
+        <span class="sparkle s1"></span>
+        <span class="sparkle s2"></span>
+        <span class="sparkle s3"></span>
+        <span class="sparkle s4"></span>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="eyebrow hero-anim" style="--hero-delay: 0.05s">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroEyebrow">Современная стоматология • Приём по записи</span>
+          </div>
+
+          <h1 class="hero-title hero-anim" style="--hero-delay: 0.14s" data-i18n="heroTitle">
+            Здоровая и безупречная улыбка <span class="text-gradient">без боли</span>
+          </h1>
+
+          <p class="hero-subtitle hero-anim" style="--hero-delay: 0.24s" data-i18n="heroSubtitle">
+            Хирург-стоматолог <strong>DR. SARDOR BATIROVICH</strong> — стаж 8 лет, бережное лечение, эстетическая реставрация и индивидуальный подход с применением современных технологий и стерильности.
+          </p>
+
+          <div class="hero-actions hero-anim" style="--hero-delay: 0.34s">
+            <button type="button" class="btn btn-primary btn-lg btn-shimmer" data-open-booking>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+              <span data-i18n="ctaBookFull">Записаться на приём</span>
+            </button>
+
+            <a href="tel:+998914352135" class="btn btn-glass btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>+998 91 435 21 35</span>
+            </a>
+          </div>
+
+          <div class="hero-trust hero-anim" style="--hero-delay: 0.44s">
+            <div class="trust-item">
+              <span class="trust-check" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.25 7.25a1 1 0 01-1.415 0l-3.25-3.25a1 1 0 111.414-1.42l2.543 2.544 6.543-6.544a1 1 0 011.415 0z" clip-rule="evenodd"/></svg>
+              </span>
+              <span data-i18n="heroTrust1">Анестезия нового поколения</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-check" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.25 7.25a1 1 0 01-1.415 0l-3.25-3.25a1 1 0 111.414-1.42l2.543 2.544 6.543-6.544a1 1 0 011.415 0z" clip-rule="evenodd"/></svg>
+              </span>
+              <span data-i18n="heroTrust2">Европейские материалы</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-check" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.25 7.25a1 1 0 01-1.415 0l-3.25-3.25a1 1 0 111.414-1.42l2.543 2.544 6.543-6.544a1 1 0 011.415 0z" clip-rule="evenodd"/></svg>
+              </span>
+              <span data-i18n="heroTrust3">Гарантия на работу</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-anim" style="--hero-delay: 0.22s" id="heroParallax">
+          <div class="hero-halo" aria-hidden="true"></div>
+          <div class="hero-ring" aria-hidden="true"></div>
+
+          <div class="hero-photo-card">
+            <img
+              src="assets/doctor-hero.jpg"
+              alt="DR. SARDOR BATIROVICH — хирург-стоматолог"
+              class="hero-photo"
+              width="640"
+              height="640"
+              loading="eager"
+              decoding="async"
+            />
+            <div class="hero-photo-caption">
+              <span class="caption-name">DR. SARDOR BATIROVICH</span>
+              <span class="caption-role" data-i18n="doctorRole">Хирург-стоматолог</span>
+            </div>
+          </div>
+
+          <div class="float-badge badge-top-left" aria-hidden="true">
+            <span class="badge-icon badge-icon-teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </span>
+            <span class="badge-text">
+              <strong data-i18n="badgeSterileTitle">Стерильность</strong>
+              <small data-i18n="badgeSterileSub">Стандарт 100%</small>
+            </span>
+          </div>
+
+          <div class="float-badge badge-bottom-left" aria-hidden="true">
+            <span class="badge-icon badge-icon-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 2l2.4 7.4h7.6l-6.2 4.5 2.4 7.4-6.2-4.5-6.2 4.5 2.4-7.4-6.2-4.5h7.6z"/>
+              </svg>
+            </span>
+            <span class="badge-text">
+              <strong>100% <span data-i18n="badgePainlessTitle">Без боли</span></strong>
+              <small data-i18n="badgePainlessSub">Комфортное лечение</small>
+            </span>
+          </div>
+
+          <div class="float-badge badge-right" aria-hidden="true">
+            <span class="badge-icon badge-icon-gold">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+            </span>
+            <span class="badge-text">
+              <strong>5.0 ★</strong>
+              <small data-i18n="badgeRatingSub">Рейтинг пациентов</small>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <a href="#stats" class="scroll-mouse" aria-label="Прокрутить вниз">
+          <span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Animated Stats Strip -->
+    <section class="stats-section" id="stats" aria-label="Показатели клиники">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal reveal-up" style="--delay: 0.05s">
+            <div class="stat-value">
+              <span class="counter" data-count="3500" data-decimals="0">0</span><span class="stat-suffix">+</span>
+            </div>
+            <p class="stat-label" data-i18n="stat1Label">Довольных пациентов</p>
+          </div>
+
+          <div class="stat-card reveal reveal-up" style="--delay: 0.12s">
+            <div class="stat-value">
+              <span class="counter" data-count="8" data-decimals="0">0</span>
+            </div>
+            <p class="stat-label" data-i18n="stat2Label">Лет стажа</p>
+          </div>
+
+          <div class="stat-card reveal reveal-up" style="--delay: 0.19s">
+            <div class="stat-value">
+              <span class="counter" data-count="100" data-decimals="0">0</span><span class="stat-suffix">%</span>
+            </div>
+            <p class="stat-label" data-i18n="stat3Label">Стерильность</p>
+          </div>
+
+          <div class="stat-card reveal reveal-up" style="--delay: 0.26s">
+            <div class="stat-value">
+              <span class="counter" data-count="5.0" data-decimals="1">0.0</span><span class="stat-suffix stat-star">★</span>
+            </div>
+            <p class="stat-label" data-i18n="stat4Label">Оценка пациентов</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal reveal-up">
+          <span class="section-tag" data-i18n="servicesTag">Наши услуги</span>
+          <h2 class="section-title" data-i18n="servicesTitle">Комплексная забота о вашей улыбке</h2>
+          <p class="section-desc" data-i18n="servicesDesc">
+            От профилактики и бережного лечения кариеса до художественной реставрации и имплантации.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card reveal reveal-up" style="--delay: 0.05s">
+            <div class="service-top">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3c-3.5 0-6.5 2.2-6.5 6.2 0 3 1.1 5.6 1.9 8.7.6 2.3 1.2 4.1 2.4 4.1 1.1 0 1.4-2.8 1.9-5.1.1-.5.5-.5.6 0 .5 2.3.8 5.1 1.9 5.1 1.2 0 1.8-1.8 2.4-4.1.8-3.1 1.9-5.7 1.9-8.7C18.5 5.2 15.5 3 12 3z"/>
+                  <path d="M12 7v4M10 9h4"/>
+                </svg>
+              </div>
+              <span class="service-pill" data-i18n="srv1Tag">Без боли</span>
+            </div>
+            <h3 class="service-title" data-i18n="srv1Title">Терапия и лечение кариеса</h3>
+            <p class="service-text" data-i18n="srv1Desc">
+              Щадящее удаление поражённых тканей, лечение пульпита и постановка световых пломб, неотличимых от эмали.
+            </p>
+            <div class="service-footer">
+              <span class="service-meta" data-i18n="srv1Meta">30–60 мин</span>
+              <button type="button" class="service-link" data-open-booking data-service="therapy">
+                <span data-i18n="srvBook">Записаться</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card reveal reveal-up" style="--delay: 0.1s">
+            <div class="service-top">
+              <div class="service-icon icon-purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2l2.2 6.2L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.8L12 2z"/>
+                  <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/>
+                </svg>
+              </div>
+              <span class="service-pill pill-blue" data-i18n="srv2Tag">Эстетика</span>
+            </div>
+            <h3 class="service-title" data-i18n="srv2Title">Эстетическая реставрация и виниры</h3>
+            <p class="service-text" data-i18n="srv2Desc">
+              Восстановление формы, цвета и симметрии зубов композитными и керамическими винирами для естественной улыбки.
+            </p>
+            <div class="service-footer">
+              <span class="service-meta" data-i18n="srv2Meta">Премиум</span>
+              <button type="button" class="service-link" data-open-booking data-service="veneers">
+                <span data-i18n="srvBook">Записаться</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card reveal reveal-up" style="--delay: 0.15s">
+            <div class="service-top">
+              <div class="service-icon icon-teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3a9 9 0 0 0 0 18c4.97 0 9-4.03 9-9a9 9 0 0 0-9-9z"/>
+                  <path d="M8 12s1.5 2 4 2 4-2 4-2"/>
+                  <path d="M9 9h.01M15 9h.01"/>
+                </svg>
+              </div>
+              <span class="service-pill pill-teal" data-i18n="srv3Tag">Гигиена</span>
+            </div>
+            <h3 class="service-title" data-i18n="srv3Title">Профессиональная чистка и отбеливание</h3>
+            <p class="service-text" data-i18n="srv3Desc">
+              Ультразвуковая чистка, Air-Flow и бережное осветление эмали на несколько тонов без повышенной чувствительности.
+            </p>
+            <div class="service-footer">
+              <span class="service-meta" data-i18n="srv3Meta">40–50 мин</span>
+              <button type="button" class="service-link" data-open-booking data-service="cleaning">
+                <span data-i18n="srvBook">Записаться</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card reveal reveal-up" style="--delay: 0.2s">
+            <div class="service-top">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 3h6l1 6H8l1-6z"/>
+                  <path d="M9.5 9v10a2.5 2.5 0 0 0 5 0V9"/>
+                  <path d="M9 12h6M9.2 15h5.6"/>
+                </svg>
+              </div>
+              <span class="service-pill" data-i18n="srv4Tag">Надёжно</span>
+            </div>
+            <h3 class="service-title" data-i18n="srv4Title">Имплантация и протезирование</h3>
+            <p class="service-text" data-i18n="srv4Desc">
+              Цифровое планирование, коронки из диоксида циркония и долговечное восстановление жевательной функции.
+            </p>
+            <div class="service-footer">
+              <span class="service-meta" data-i18n="srv4Meta">С гарантией</span>
+              <button type="button" class="service-link" data-open-booking data-service="implants">
+                <span data-i18n="srvBook">Записаться</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card reveal reveal-up" style="--delay: 0.25s">
+            <div class="service-top">
+              <div class="service-icon icon-teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="service-pill pill-teal" data-i18n="srv5Tag">Атравматично</span>
+            </div>
+            <h3 class="service-title" data-i18n="srv5Title">Безболезненное удаление зубов</h3>
+            <p class="service-text" data-i18n="srv5Desc">
+              Аккуратное удаление зубов любой сложности, включая зубы мудрости, с быстрым заживлением и мягким восстановлением.
+            </p>
+            <div class="service-footer">
+              <span class="service-meta" data-i18n="srv5Meta">Комфортно</span>
+              <button type="button" class="service-link" data-open-booking data-service="extraction">
+                <span data-i18n="srvBook">Записаться</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card reveal reveal-up" style="--delay: 0.3s">
+            <div class="service-top">
+              <div class="service-icon icon-purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <path d="M9 15h6M9 11h2"/>
+                </svg>
+              </div>
+              <span class="service-pill pill-blue" data-i18n="srv6Tag">Осмотр</span>
+            </div>
+            <h3 class="service-title" data-i18n="srv6Title">Консультация и диагностика</h3>
+            <p class="service-text" data-i18n="srv6Desc">
+              Детальный осмотр полости рта, понятный разбор состояния каждого зуба и прозрачный пошаговый план лечения.
+            </p>
+            <div class="service-footer">
+              <span class="service-meta" data-i18n="srv6Meta">20–30 мин</span>
+              <button type="button" class="service-link" data-open-booking data-service="consult">
+                <span data-i18n="srvBook">Записаться</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Doctor Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="resume-card reveal reveal-left">
+          <div class="resume-header">
+            <span class="resume-tag" data-i18n="resumeTag">Резюме</span>
+            <h3 class="resume-name">Dr. Sardor Batirovich</h3>
+            <p class="resume-role" data-i18n="doctorRole">Хирург-стоматолог</p>
+            <span class="resume-exp-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <polyline points="12 7 12 12 15.5 14"/>
+              </svg>
+              <span data-i18n="resumeExpBadge">Стаж: 8 лет</span>
+            </span>
+          </div>
+
+          <div class="resume-body">
+            <div class="resume-item">
+              <span class="resume-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10L12 5 2 10l10 5 10-5z"/>
+                  <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/>
+                </svg>
+              </span>
+              <div class="resume-item-content">
+                <span class="resume-label" data-i18n="resumeEduLabel">Образование</span>
+                <p class="resume-value" data-i18n="resumeEduVal">Ташкентский государственный стоматологический институт</p>
+              </div>
+            </div>
+
+            <div class="resume-item">
+              <span class="resume-icon resume-icon-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+              </span>
+              <div class="resume-item-content">
+                <span class="resume-label" data-i18n="resumeWorkLabel">Академическая деятельность</span>
+                <p class="resume-value" data-i18n="resumeAcadVal">С 2026 года — PhD, доцент-преподаватель в Азиатском международном институте</p>
+              </div>
+            </div>
+
+            <div class="resume-item resume-item-clinics">
+              <span class="resume-icon resume-icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"/>
+                  <path d="M5 21V7l8-4v18"/>
+                  <path d="M19 21V11l-6-4"/>
+                  <path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/>
+                </svg>
+              </span>
+              <div class="resume-item-content">
+                <span class="resume-label" data-i18n="resumeClinicsLabel">Клиники приёма</span>
+                <div class="resume-clinics">
+                  <div class="clinic-pill">
+                    <span class="clinic-city" data-i18n="clinic1City">Шаватский район</span>
+                    <strong class="clinic-name" data-i18n="clinic1Name">Sherxon dental klinikasi</strong>
+                  </div>
+                  <div class="clinic-pill">
+                    <span class="clinic-city" data-i18n="clinic2City">г. Ургенч</span>
+                    <strong class="clinic-name" data-i18n="clinic2Name">Quvondiq medical-2 klinikasi</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal reveal-right">
+          <span class="section-tag" data-i18n="aboutTag">О враче</span>
+          <h2 class="section-title" data-i18n="aboutTitle">
+            Ваш комфорт и доверие — главный приоритет
+          </h2>
+          <p class="about-text" data-i18n="aboutText1">
+            Меня зовут <strong>DR. SARDOR BATIROVICH</strong> — хирург-стоматолог с 8-летним стажем. В своей практике я сочетаю современные клинические протоколы, внимательное отношение и эстетическое чутьё, чтобы каждый визит к стоматологу проходил спокойно и без стресса.
+          </p>
+          <p class="about-text" data-i18n="aboutText2">
+            Перед началом любого лечения мы подробно обсуждаем снимки, варианты материалов и этапы — без скрытых процедур и лишней спешки. Наша цель — сохранить ваши здоровые зубы на долгие годы.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <div>
+                <h3 data-i18n="feat1Title">Современная анестезия</h3>
+                <p data-i18n="feat1Desc">Комфортное лечение без страха и боли</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h3 data-i18n="feat2Title">Премиальные материалы</h3>
+                <p data-i18n="feat2Desc">Сертифицированные составы из Европы и Японии</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </span>
+              <div>
+                <h3 data-i18n="feat3Title">Точная диагностика</h3>
+                <p data-i18n="feat3Desc">Внимание к каждой детали при осмотре</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <div>
+                <h3 data-i18n="feat4Title">Индивидуальный план</h3>
+                <p data-i18n="feat4Desc">Понятные сроки и прозрачный подход</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cta-row">
+            <button type="button" class="btn btn-primary btn-lg btn-shimmer" data-open-booking data-i18n="ctaBookConsult">
+              Записаться на консультацию
+            </button>
+            <a href="tel:+998914352135" class="about-phone-link">
+              <span data-i18n="callNowLabel">Позвонить сейчас</span>
+              <strong>+998 91 435 21 35</strong>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head reveal reveal-up">
+          <span class="section-tag" data-i18n="processTag">Этапы лечения</span>
+          <h2 class="section-title" data-i18n="processTitle">Как проходит визит к врачу</h2>
+          <p class="section-desc" data-i18n="processDesc">
+            Чёткий и спокойный маршрут — от первого звонка до уверенной улыбки.
+          </p>
+        </div>
+
+        <div class="process-track">
+          <div class="process-line" aria-hidden="true"></div>
+
+          <div class="process-step reveal reveal-up" style="--delay: 0.05s">
+            <div class="step-number">01</div>
+            <h3 data-i18n="step1Title">Запись и осмотр</h3>
+            <p data-i18n="step1Desc">Выбираете удобное время по телефону или через форму, приходите без очередей.</p>
+          </div>
+
+          <div class="process-step reveal reveal-up" style="--delay: 0.14s">
+            <div class="step-number">02</div>
+            <h3 data-i18n="step2Title">Диагностика и план</h3>
+            <p data-i18n="step2Desc">Проводим тщательную диагностику и составляем прозрачный план лечения.</p>
+          </div>
+
+          <div class="process-step reveal reveal-up" style="--delay: 0.23s">
+            <div class="step-number">03</div>
+            <h3 data-i18n="step3Title">Комфортное лечение</h3>
+            <p data-i18n="step3Desc">Бережно выполняем процедуры с современной анестезией и заботой о деталях.</p>
+          </div>
+
+          <div class="process-step reveal reveal-up" style="--delay: 0.32s">
+            <div class="step-number">04</div>
+            <h3 data-i18n="step4Title">Сияющая улыбка</h3>
+            <p data-i18n="step4Desc">Даём персональные рекомендации по уходу и поддерживаем результат надолго.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Standards Band & Marquee -->
+    <section class="standards-band" aria-label="Стандарты качества">
+      <div class="standards-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="standards-grid">
+          <div class="standards-intro reveal reveal-up">
+            <span class="section-tag tag-dark" data-i18n="stdTag">Стандарты качества</span>
+            <h2 class="standards-title" data-i18n="stdTitle">Почему пациенты выбирают DR. SARDOR BATIROVICH</h2>
+            <p class="standards-desc" data-i18n="stdDesc">
+              Мы уделяем одинаковое внимание безопасности, эстетике и вашему спокойствию на каждом этапе приёма.
+            </p>
+          </div>
+
+          <div class="standards-cards">
+            <div class="std-card reveal reveal-up" style="--delay: 0.08s">
+              <span class="std-num">01</span>
+              <h3 data-i18n="std1Title">Строгая стерильность</h3>
+              <p data-i18n="std1Desc">Многоступенчатая стерилизация инструментов и одноразовые расходники для каждого пациента.</p>
+            </div>
+            <div class="std-card reveal reveal-up" style="--delay: 0.16s">
+              <span class="std-num">02</span>
+              <h3 data-i18n="std2Title">Бережный подход</h3>
+              <p data-i18n="std2Desc">Внимательное отношение даже к самым тревожным пациентам и полная обратная связь во время приёма.</p>
+            </div>
+            <div class="std-card reveal reveal-up" style="--delay: 0.24s">
+              <span class="std-num">03</span>
+              <h3 data-i18n="std3Title">Естественная эстетика</h3>
+              <p data-i18n="std3Desc">Подбор оттенка и анатомии зубов так, чтобы реставрации выглядели максимально натурально.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Infinite Marquee -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span><i class="dot"></i><em data-i18n="mq1">100% Стерильность</em></span>
+            <span><i class="dot"></i><em data-i18n="mq2">Безболезненное лечение</em></span>
+            <span><i class="dot"></i><em data-i18n="mq3">Эстетические виниры</em></span>
+            <span><i class="dot"></i><em data-i18n="mq4">Премиальные материалы</em></span>
+            <span><i class="dot"></i><em data-i18n="mq5">Точная диагностика</em></span>
+            <span><i class="dot"></i><em data-i18n="mq6">Индивидуальный подход</em></span>
+          </div>
+          <div class="marquee-group">
+            <span><i class="dot"></i><em data-i18n="mq1">100% Стерильность</em></span>
+            <span><i class="dot"></i><em data-i18n="mq2">Безболезненное лечение</em></span>
+            <span><i class="dot"></i><em data-i18n="mq3">Эстетические виниры</em></span>
+            <span><i class="dot"></i><em data-i18n="mq4">Премиальные материалы</em></span>
+            <span><i class="dot"></i><em data-i18n="mq5">Точная диагностика</em></span>
+            <span><i class="dot"></i><em data-i18n="mq6">Индивидуальный подход</em></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="reviews-head reveal reveal-up">
+          <div>
+            <span class="section-tag" data-i18n="reviewsTag">Отзывы пациентов</span>
+            <h2 class="section-title" data-i18n="reviewsTitle">Что говорят о приёме</h2>
+          </div>
+          <div class="reviews-controls">
+            <button type="button" class="slider-btn" id="reviewsPrev" aria-label="Предыдущий отзыв">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="slider-btn" id="reviewsNext" aria-label="Следующий отзыв">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="reviews-track" id="reviewsTrack">
+          <article class="review-card reveal reveal-up" style="--delay: 0.05s">
+            <div class="review-stars" aria-label="5 из 5 звёзд">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+            </div>
+            <p class="review-text" data-i18n="rev1Text">
+              «Раньше очень боялся стоматологов, но у доктора Сардора Батировича всё прошло абсолютно без боли. Всё спокойно объяснил, показал и сделал аккуратно. Теперь лечусь только здесь!»
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">АК</div>
+              <div>
+                <strong data-i18n="rev1Name">Азиз Каримов</strong>
+                <span data-i18n="rev1Srv">Лечение кариеса</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-up" style="--delay: 0.14s">
+            <div class="review-stars" aria-label="5 из 5 звёзд">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+            </div>
+            <p class="review-text" data-i18n="rev2Text">
+              «Делала эстетическую реставрацию передних зубов и чистку. Результат превзошёл ожидания — улыбка выглядит очень естественно, а оттенок подобран идеально. Огромное спасибо врачу!»
+            </p>
+            <div class="review-author">
+              <div class="author-avatar avatar-teal">МР</div>
+              <div>
+                <strong data-i18n="rev2Name">Малика Рахимова</strong>
+                <span data-i18n="rev2Srv">Реставрация и чистка</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-up" style="--delay: 0.23s">
+            <div class="review-stars" aria-label="5 из 5 звёзд">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+            </div>
+            <p class="review-text" data-i18n="rev3Text">
+              «Удаляли сложный зуб мудрости — я даже не заметил, как всё завершилось. Никакого отёка, доктор дал чёткие рекомендации и был на связи. Очень рекомендую всем!»
+            </p>
+            <div class="review-author">
+              <div class="author-avatar avatar-purple">ДЮ</div>
+              <div>
+                <strong data-i18n="rev3Name">Дильшод Юсупов</strong>
+                <span data-i18n="rev3Srv">Удаление зуба</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews-dots" id="reviewsDots" aria-hidden="true">
+          <button type="button" class="dot-btn is-active" data-slide="0"></button>
+          <button type="button" class="dot-btn" data-slide="1"></button>
+          <button type="button" class="dot-btn" data-slide="2"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head reveal reveal-up">
+          <span class="section-tag" data-i18n="faqTag">Частые вопросы</span>
+          <h2 class="section-title" data-i18n="faqTitle">Ответы на популярные вопросы</h2>
+          <p class="section-desc" data-i18n="faqDesc">
+            Всё, что важно знать перед первым визитом к стоматологу.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal reveal-up" style="--delay: 0.04s">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq1Q">Больно ли лечить зубы?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer" data-i18n="faq1A">
+                Нет. Перед любой манипуляцией используется современная анестезия с мягким обезболиванием места укола. Вы чувствуете себя спокойно и комфортно на протяжении всего приёма.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-up" style="--delay: 0.08s">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq2Q">Как подготовиться к первому визиту?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer" data-i18n="faq2A">
+                Достаточно почистить зубы и прийти за 5–10 минут до назначенного времени. Если у вас есть недавние снимки или вопросы, возьмите их с собой.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-up" style="--delay: 0.12s">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq3Q">Как часто нужно делать профессиональную чистку?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer" data-i18n="faq3A">
+                В профилактических целях рекомендуется проводить чистку 1 раз в 6 месяцев. Это помогает сохранить эмаль светлой, укрепить дёсны и предупредить кариес.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-up" style="--delay: 0.16s">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq4Q">Как быстро записаться на приём?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer" data-i18n="faq4A">
+                Позвоните напрямую по номеру +998 91 435 21 35, напишите в Telegram/WhatsApp или оставьте заявку на сайте — мы подберём ближайшее удобное время.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal reveal-up" style="--delay: 0.2s">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq5Q">Даётся ли гарантия на лечение и реставрации?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer" data-i18n="faq5A">
+                Да, на выполненные работы предоставляется гарантия при соблюдении рекомендаций врача и регулярных профилактических осмотров.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal reveal-left">
+            <span class="section-tag" data-i18n="contactTag">Контакты и запись</span>
+            <h2 class="section-title" data-i18n="contactTitle">Запишитесь на приём прямо сейчас</h2>
+            <p class="contact-desc" data-i18n="contactDesc">
+              Свяжитесь напрямую по телефону или оставьте заявку — DR. SARDOR BATIROVICH ответит и подберёт удобное время визита.
+            </p>
+
+            <div class="phone-card">
+              <div class="phone-card-left">
+                <span class="phone-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="phone-label" data-i18n="phoneLabel">Телефон для записи</span>
+                  <a href="tel:+998914352135" class="phone-number">+998 91 435 21 35</a>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" id="copyPhoneBtn" aria-label="Скопировать номер">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span data-i18n="copyBtn">Копировать</span>
+              </button>
+            </div>
+
+            <div class="messenger-row">
+              <a href="https://t.me/+998914352135" target="_blank" rel="noopener noreferrer" class="messenger-btn messenger-tg">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Telegram</span>
+              </a>
+
+              <a href="https://wa.me/998914352135" target="_blank" rel="noopener noreferrer" class="messenger-btn messenger-wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="info-mini-list">
+              <div class="info-mini-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <div>
+                  <strong data-i18n="hoursLabel">График приёма</strong>
+                  <span data-i18n="hoursFull">Пн–Сб: 09:00 – 20:00 • Вс: по записи</span>
+                </div>
+              </div>
+
+              <div class="info-mini-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+                <div>
+                  <strong data-i18n="addressLabel">Локация</strong>
+                  <span data-i18n="addressValue">Шаватский р-н: Sherxon dental klinikasi • г. Ургенч: Quvondiq medical-2 klinikasi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal reveal-right">
+            <form id="contactForm" class="booking-form" novalidate>
+              <h3 class="form-title" data-i18n="formTitle">Онлайн-запись на приём</h3>
+              <p class="form-subtitle" data-i18n="formSubtitle">Оставьте контакты — мы перезвоним в ближайшее время.</p>
+
+              <div class="form-group">
+                <label for="contactName" data-i18n="fieldName">Ваше имя</label>
+                <input type="text" id="contactName" name="name" required data-i18n-placeholder="fieldNamePh" placeholder="Например, Алишер" />
+              </div>
+
+              <div class="form-group">
+                <label for="contactPhone" data-i18n="fieldPhone">Номер телефона</label>
+                <input type="tel" id="contactPhone" name="phone" required value="+998 " placeholder="+998 90 123 45 67" inputmode="tel" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactService" data-i18n="fieldService">Услуга</label>
+                  <select id="contactService" name="service">
+                    <option value="consult" data-i18n="srv6Title">Консультация и диагностика</option>
+                    <option value="therapy" data-i18n="srv1Title">Терапия и лечение кариеса</option>
+                    <option value="veneers" data-i18n="srv2Title">Эстетическая реставрация и виниры</option>
+                    <option value="cleaning" data-i18n="srv3Title">Профессиональная чистка и отбеливание</option>
+                    <option value="implants" data-i18n="srv4Title">Имплантация и протезирование</option>
+                    <option value="extraction" data-i18n="srv5Title">Безболезненное удаление зубов</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactTime" data-i18n="fieldTime">Удобное время</label>
+                  <select id="contactTime" name="time">
+                    <option value="morning" data-i18n="timeMorning">Утро (09:00–13:00)</option>
+                    <option value="afternoon" data-i18n="timeAfternoon">День (13:00–17:00)</option>
+                    <option value="evening" data-i18n="timeEvening">Вечер (17:00–20:00)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" data-i18n="fieldMessage">Комментарий (необязательно)</label>
+                <textarea id="contactMessage" name="message" rows="3" data-i18n-placeholder="fieldMessagePh" placeholder="Опишите, что вас беспокоит..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block btn-shimmer" data-i18n="formSubmit">
+                Отправить заявку
+              </button>
+              <p class="form-error" id="contactError" role="alert" aria-live="polite"></p>
+            </form>
+
+            <div class="form-success" id="contactSuccess" hidden>
+              <svg class="success-check" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle class="check-circle" cx="32" cy="32" r="28" stroke="#0D9488" stroke-width="4" />
+                <path class="check-mark" d="M20 33L28 41L44 24" stroke="#0D9488" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <h3 data-i18n="successTitle">Заявка готова!</h3>
+              <p class="success-summary" id="contactSuccessText"></p>
+              <div class="success-actions">
+                <a href="tel:+998914352135" class="btn btn-primary btn-block">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span data-i18n="successCall">Позвонить +998 91 435 21 35</span>
+                </a>
+                <a href="https://wa.me/998914352135" target="_blank" rel="noopener noreferrer" class="btn btn-outline-teal btn-block" id="contactWaLink">
+                  <span data-i18n="successWa">Отправить в WhatsApp</span>
+                </a>
+                <button type="button" class="btn-text-reset" id="contactResetBtn" data-i18n="successReset">Новая заявка</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 6C14.8 6 11 9.4 11 14.8C11 19 12.6 22.8 13.8 27.2C14.7 30.5 15.6 34.5 17.5 34.5C19 34.5 19.3 30.6 19.8 27.4C19.9 26.8 20.1 26.8 20.2 27.4C20.7 30.6 21 34.5 22.5 34.5C24.4 34.5 25.3 30.5 26.2 27.2C27.4 22.8 29 19 29 14.8C29 9.4 25.2 6 20 6Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">DR. SARDOR</span>
+            <span class="brand-sub">BATIROVICH</span>
+          </span>
+        </div>
+        <p class="footer-note" data-i18n="footerNote">Современная стоматология и забота о вашей улыбке.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#services" data-i18n="navServices">Услуги</a>
+        <a href="#about" data-i18n="navAbout">О враче</a>
+        <a href="#process" data-i18n="navProcess">Этапы</a>
+        <a href="#reviews" data-i18n="navReviews">Отзывы</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </div>
+
+      <div class="footer-contact">
+        <a href="tel:+998914352135" class="footer-phone">+998 91 435 21 35</a>
+        <span class="footer-hours" data-i18n="hoursShort">Пн–Сб: 09:00 – 20:00</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> DR. SARDOR BATIROVICH. <span data-i18n="footerRights">Все права защищены.</span></p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-bottom-bar" aria-label="Быстрые действия">
+    <a href="tel:+998914352135" class="mbb-btn mbb-call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span data-i18n="mbbCall">Позвонить</span>
+    </a>
+    <button type="button" class="mbb-btn mbb-book btn-shimmer" data-open-booking>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+        <line x1="16" y1="2" x2="16" y2="6"/>
+        <line x1="8" y1="2" x2="8" y2="6"/>
+        <line x1="3" y1="10" x2="21" y2="10"/>
+      </svg>
+      <span data-i18n="mbbBook">Записаться</span>
+    </button>
+  </div>
+
+  <!-- Back to Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- Quick-Booking Modal -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть окно">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <form id="modalBookingForm" class="booking-form" novalidate>
+        <div class="modal-head">
+          <span class="section-tag" data-i18n="modalTag">Быстрая запись</span>
+          <h3 id="modalTitle" class="form-title" data-i18n="modalTitle">Запись к DR. SARDOR BATIROVICH</h3>
+          <p class="form-subtitle" data-i18n="modalSub">Заполните короткую форму или позвоните: +998 91 435 21 35</p>
+        </div>
+
+        <div class="form-group">
+          <label for="modalName" data-i18n="fieldName">Ваше имя</label>
+          <input type="text" id="modalName" name="name" required data-i18n-placeholder="fieldNamePh" placeholder="Например, Алишер" />
+        </div>
+
+        <div class="form-group">
+          <label for="modalPhone" data-i18n="fieldPhone">Номер телефона</label>
+          <input type="tel" id="modalPhone" name="phone" required value="+998 " placeholder="+998 90 123 45 67" inputmode="tel" />
+        </div>
+
+        <div class="form-group">
+          <label for="modalService" data-i18n="fieldService">Услуга</label>
+          <select id="modalService" name="service">
+            <option value="consult" data-i18n="srv6Title">Консультация и диагностика</option>
+            <option value="therapy" data-i18n="srv1Title">Терапия и лечение кариеса</option>
+            <option value="veneers" data-i18n="srv2Title">Эстетическая реставрация и виниры</option>
+            <option value="cleaning" data-i18n="srv3Title">Профессиональная чистка и отбеливание</option>
+            <option value="implants" data-i18n="srv4Title">Имплантация и протезирование</option>
+            <option value="extraction" data-i18n="srv5Title">Безболезненное удаление зубов</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="modalTime" data-i18n="fieldTime">Удобное время</label>
+          <select id="modalTime" name="time">
+            <option value="morning" data-i18n="timeMorning">Утро (09:00–13:00)</option>
+            <option value="afternoon" data-i18n="timeAfternoon">День (13:00–17:00)</option>
+            <option value="evening" data-i18n="timeEvening">Вечер (17:00–20:00)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block btn-shimmer" data-i18n="formSubmit">
+          Отправить заявку
+        </button>
+        <p class="form-error" id="modalError" role="alert" aria-live="polite"></p>
+      </form>
+
+      <div class="form-success" id="modalSuccess" hidden>
+        <svg class="success-check" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle class="check-circle" cx="32" cy="32" r="28" stroke="#0D9488" stroke-width="4" />
+          <path class="check-mark" d="M20 33L28 41L44 24" stroke="#0D9488" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <h3 data-i18n="successTitle">Заявка готова!</h3>
+        <p class="success-summary" id="modalSuccessText"></p>
+        <div class="success-actions">
+          <a href="tel:+998914352135" class="btn btn-primary btn-block">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span data-i18n="successCall">Позвонить +998 91 435 21 35</span>
+          </a>
+          <a href="https://wa.me/998914352135" target="_blank" rel="noopener noreferrer" class="btn btn-outline-teal btn-block" id="modalWaLink">
+            <span data-i18n="successWa">Отправить в WhatsApp</span>
+          </a>
+          <button type="button" class="btn-text-reset" id="modalResetBtn" data-close-modal data-i18n="successClose">Закрыть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
